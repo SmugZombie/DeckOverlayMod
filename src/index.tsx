@@ -6,6 +6,7 @@ import {
   PanelSectionRow,
   SliderField,
   ToggleField,
+  gamepadDialogClasses,
   staticClasses
 } from "@decky/ui";
 import { callable, definePlugin, toaster } from "@decky/api";
@@ -223,14 +224,14 @@ function Content() {
               <div style={{ display: "flex", alignItems: "center", width: "100%", gap: "8px" }}>
                 <div style={{ flex: 1 }}>{idx + 1}. {stat.label}</div>
                 <button
-                  className={staticClasses.Button}
+                  className={gamepadDialogClasses.Button}
                   disabled={saving || idx === 0}
                   onClick={() => updateProfile({ selected: moveItem(profile.selected, idx, idx - 1) })}
                 >
                   ↑
                 </button>
                 <button
-                  className={staticClasses.Button}
+                  className={gamepadDialogClasses.Button}
                   disabled={saving || idx === selectedLabels.length - 1}
                   onClick={() => updateProfile({ selected: moveItem(profile.selected, idx, idx + 1) })}
                 >
