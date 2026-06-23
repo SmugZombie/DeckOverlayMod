@@ -1,0 +1,17 @@
+{
+  "name": "Overlay Editor",
+  "author": "Ron Egli / ChatGPT",
+  "version": "0.1.4",
+  "flags": [],
+  "publish": {
+    "tags": [
+      "performance",
+      "overlay",
+      "mangohud",
+      "steamdeck"
+    ],
+    "description": "Edit custom MangoHud performance overlay stats and ordering from Decky Loader.",
+    "image": ""
+  },
+  "api_version": 1
+}
